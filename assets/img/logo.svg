@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Silva - Suporte Técnico em TI Remoto</title>
+  <desc id="desc">Logo com ícone de balão de atendimento e chave de suporte, ao lado do nome Silva e do cargo Suporte TI Remoto.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6feb"/>
+      <stop offset="1" stop-color="#155ec7"/>
+    </linearGradient>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dceaff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0b2d63" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="716" height="176" rx="30" fill="url(#bg)" filter="url(#shadow)"/>
+
+  <!-- Ícone: balão de atendimento + chave de suporte -->
+  <g transform="translate(34 28)">
+    <rect x="0" y="0" width="124" height="124" rx="30" fill="url(#iconBg)" opacity="0.98"/>
+    <path d="M28 40h68a16 16 0 0 1 16 16v34a16 16 0 0 1-16 16H70L50 120v-14H28a16 16 0 0 1-16-16V56a16 16 0 0 1 16-16z" fill="#1f6feb"/>
+    <path d="M46 73.5h42" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M46 89h28" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="65" cy="73.5" r="4" fill="#ffffff"/>
+  </g>
+
+  <!-- Texto -->
+  <text x="186" y="82" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff" letter-spacing="-1">Silva</text>
+  <text x="188" y="118" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="22" font-weight="600" fill="#dceaff" letter-spacing="1.2">SUPORTE TI REMOTO</text>
+  <rect x="188" y="130" width="70" height="4" rx="2" fill="#7fc4ff"/>
+  <text x="268" y="138" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="16" font-weight="500" fill="#bcdcff">atendimento ao cliente</text>
+</svg>
